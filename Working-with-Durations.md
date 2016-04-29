@@ -1,6 +1,6 @@
 
 Konf, the type safe Java configuration library, has a way to configure `java.time.Duration`.
-You use the `getDuration(path)` method to read a duration from a location. 
+You use the `getDuration(path)` and `getDurationList(path)` method to read a duration from a location. 
 
 #### Different way to configure duration
 ```javascript
