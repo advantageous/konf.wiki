@@ -1,4 +1,4 @@
-Konf can read numbers. 
+Konf can reads list of numbers. 
 
 * `getIntList` reads list of ints
 * `getLongList` reads list of longs
