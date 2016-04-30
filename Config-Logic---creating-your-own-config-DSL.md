@@ -19,13 +19,14 @@ var log = createLogger("config.log");
 function mesosPortAt(index, defaultPort) {
   var fromMesos = env("PORT" + index);
   var portReturned = fromMesos ? parseInt(fromMesos) : defaultPort;
-  log.info("Mesos Port At " + index + " was " + portReturned + " default was {}" + defaultPort);
+  log.info("Mesos Port At " + index + " was " + portReturned +
+            " default was {}" + defaultPort);
   return portReturned;
 }
 
 ```
 
-Then you can use this config from your config files. 
+Then you can use this config "DSL" from your config files. 
 The example `todo-service-development.js`
 uses the config logic functions from the previous example, namely, 
 `mesosPortAt` and `createLogger` (development deploy).
@@ -82,8 +83,9 @@ log.info("impressions PORT_1 {} ", env("PORT1"));
 ```
 
 Notice we added `getDockerHost` to our dev config file.
+These config files would exist in your deployment jar files.
 
-Your production version can use just your "standard" config functions.
+Your production version can use just your "standard" config functions as follows.
 
 #### todo-service-production.js
 ```javascript
