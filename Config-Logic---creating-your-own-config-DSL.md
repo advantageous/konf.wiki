@@ -1,14 +1,14 @@
 
 
 At times it is helpful to add some configuration logic to a config file. 
-As long as you keep the logic to config and you don't make it to difficult,
-then you should.
+As long as you keep the logic to config small and only put in config logic. 
+The config logic should not be complicated.
 
 The config logic forms a DSL for your configuration.
 If you do not need this then use JSON or YAML for your config.
-We find it very useful for working in EC2, Jenkins, local dev boxes, Heroku and Mesosphere. 
+We find it very useful for working in EC2, Jenkins, local dev boxes, Nomad, Heroku and Mesosphere. 
 
-Here is an example that figures out port numbers running in Mesosphere.
+Here is an example that figures out port numbers running in `Mesosphere`.
 
 #### mycompany-config-utils.js example config javascript
 ```javascript
@@ -194,3 +194,5 @@ public final class ConfigUtils {
 }
 
 ```
+
+That is it. Now you can write your own config DSLs. Happy coding!
