@@ -18,6 +18,27 @@ We added these helper functions to the JavaScript config.
 * `getBoolean(path)` read a boolean
 * `getBooleanList(path)` read a list of booleans
 
+#### Documented using Konf to define your own DSL
+## Defining your own config DSL with Konf
+
+You can define you own config DSL for your environment. 
+We have a [full example that shows you how to create a custom config DSL](https://github.com/advantageous/konf/wiki/Config-Logic---creating-your-own-config-DSL)
+for your internal projects. The example uses Mesosphere and Docker PORT 
+look ups and it is from a real project. 
+
+#### Defining your own config DSL
+```javascript
+var config = {
+
+  platform: {
+
+    statsd: "udp://" + getDockerHost() + ":8125",
+
+    servicePort: mesosPortAt(0, 8080),
+    adminPort: mesosPortAt(1, 9090),
+    ...
+```
+
 
 #### Thanks
 
