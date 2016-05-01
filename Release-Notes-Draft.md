@@ -40,6 +40,23 @@ var config = {
 ```
 
 
+#### Using different resources when you load config
+
+```java
+        config = ConfigLoader.load(
+                      "/io/mycompany/foo-classpath.js",
+                      "classpath:test-config.js",
+                      "classpath://foo.js",
+                      "classpath:/bar.js",
+                      "file://opt/app/config.js",
+                      "file:///opt/app/config2.js",
+                      "file:/opt/app/config.js",
+                      "http://my.internal.server:9090/foo.js"
+                      );
+
+```
+
+
 #### Thanks
 
 If you like our [configuration project](https://github.com/advantageous/konf), please try our 
