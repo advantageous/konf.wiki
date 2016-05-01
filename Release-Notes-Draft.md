@@ -13,7 +13,7 @@ We added these helper functions to the JavaScript config.
 *  `java.lang.System` is imported as `system`  
 * `seconds(units)`, `minutes(units)`, `hours(units)`, `days(units)`, `millis(units)` and `milliseconds(units`) define a `Duration` which is useful for configuring timeouts and interval jobs
 
-#### Working with java.lang.Boolean
+#### Working with java.lang.Boolean for Java Config.
 
 * `getBoolean(path)` read a boolean
 * `getBooleanList(path)` read a list of booleans
