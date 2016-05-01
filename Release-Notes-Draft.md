@@ -1,27 +1,22 @@
-Added `getDuration(path)`, `getIntList(path)`, and the rest of the numbers (double, float, long).
 
+We also found out on our own project that we were missing `getBoolean(path)` and `getBooleanList(path)`, so we added them. The `getX` for numbers was modified so that it does parse a string so if the string is a number `"123"` or in the case of float or double `"12.3"`. We did this mainly so we could access environment variables easily. 
 
-#### Working with java.time.Duration
+We added these helper functions to the JavaScript config.
 
-* `getDuration(path)` get a duration
-* `getDurationList(path)` get a duration list
+#### JavaScript functions that we support
+* `sysProp(propName)` to read a sysProp as in `fooSize : sysProp("my.foo.size")`
+* `sysPropOrDefault(propName, defaultValue)` to read a sysProp or a default
+* `isWindowsOS()`, `isMacOS()`, `isUnix()`, `isLinux()`, `isSolaris()` 
+* `env()` as in `fooSize : env('MY_FOO_SIZE')` or even `fooSize : sysPropOrDefault("my.foo.size", env('MY_FOO_SIZE'))`
+* `uri()` which creates a `java.net.URI` as in `fooURI : uri ("http://localhost:8080/")` 
+* `java.time.Duration` is imported as `duration` 
+*  `java.lang.System` is imported as `system`  
+* `seconds(units)`, `minutes(units)`, `hours(units)`, `days(units)`, `millis(units)` and `milliseconds(units`) define a `Duration` which is useful for configuring timeouts and interval jobs
 
-Konf supports "10 seconds" style config for duration as well as
-having built-in functions and support for ISO-8601. See documentation 
-for [duration config](https://github.com/advantageous/konf/wiki/Working-with-Durations)
-for more details.
+#### Working with java.lang.Boolean
 
-##### 
-
-Konf can reads list of numbers. 
-
-* `getIntList` reads list of ints
-* `getLongList` reads list of longs
-* `getDoubleList` reads list of doubles
-* `getFloatList` reads list of floats
-
-See documentation [list of number configuration](https://github.com/advantageous/konf/wiki/Working-with-lists-of-ints,-longs,-doubles,) 
-for more details.
+* `getBoolean(path)` read a boolean
+* `getBooleanList(path)` read a list of booleans
 
 
 #### Thanks
