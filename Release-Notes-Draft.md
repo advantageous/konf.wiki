@@ -56,7 +56,36 @@ var config = {
 
 ```
 
+#### getMemorySize
 
+We now support getMemorySize(path) and getMemorySizeList(path).
+
+```java
+
+    /**
+     * Get a ConfigMemorySize  at location
+     *
+     * @param path path
+     * @return string at location.
+     */
+    ConfigMemorySize getMemorySize(String path);
+
+    /**
+     * Get a ConfigMemorySize  list at location
+     *
+     * @param path path
+     * @return string at location.
+     */
+    List<ConfigMemorySize > getMemorySizeList(String path);
+```
+
+This means we support config like:
+
+```javascript
+
+  diskSpace : " 10 gigabytes",
+  diskVolumes : [" 10 gigabytes", "10GB", "10 gigabytes", 10]
+```
 #### Thanks
 
 If you like our [configuration project](https://github.com/advantageous/konf), please try our 
