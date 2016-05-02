@@ -61,3 +61,8 @@ gets read before the value `abcFallback` which is in `reference.js`.
 Yet the `def` key yields the `"def"` because it is defined in `reference.js`
 but not `test-config.js`. You can implement the same style config reading and
 fallback as is in Type Safe Config but with your DSL.
+
+## Combining TypeSafe Config with Konf
+
+https://github.com/advantageous/konf-typesafe-config
+
